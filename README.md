@@ -1,4 +1,4 @@
-# bulud-magaza
+
 # BuludMağaza: şikayətlərin yönləndirilməsi
 
 ## Problem
