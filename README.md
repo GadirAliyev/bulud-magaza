@@ -2,7 +2,7 @@
 # BuludMağaza: şikayətlərin yönləndirilməsi
 
 ## Problem
-(Shikayetler chox gec cavablanir 2 gun evezine 2 saat olmalidir, )
+Mağazaya gündə 300-ə yaxın şikayət gəlir və 2 əməkdaş onları əl ilə oxuyub çatdırmır. Nəticədə müştəri cavabı 2 gün gözləyir.
 
 ## Həll
 (Sistem achar sozlere gore Menecer, Operator, Avto ve Bosh olaraq shikayetleri bolushdurur)
